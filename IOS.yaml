@@ -152,6 +152,7 @@ proxy-groups:
     icon: https://raw.githubusercontent.com/se1vis/Koolson-Qure/master/IconSet/brand/Proxy.png
     proxies:
       - 狮城自动
+      - 美国自动
       - 自动选择
       - 全部节点
       - 直连
